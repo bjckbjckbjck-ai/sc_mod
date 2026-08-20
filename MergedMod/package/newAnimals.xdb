@@ -1,0 +1,96 @@
+<NewDatabase>
+        <Folder Name="Animals" Guid="66a49cbb-cb12-4479-9b40-fbadd9db3425">
+          <EntityTemplate Name="鸡" Guid="ffffffff-0000-0000-0000-000000000000" InheritanceParent="548cf071-2593-45c2-b1c5-623b7c473612">
+            <MemberComponentTemplate Name="OnFire" Guid="ffffffff-0000-0000-0000-000000000004"/>
+            <MemberComponentTemplate Name="Health" Guid="ffffffff-0000-0000-0000-000000000005">
+              <Parameter Name="AttackResilience" Guid="ffffffff-0000-0000-0000-000000000006" Value="12" Type="float"/>
+              <Parameter Name="FireResilience" Guid="ffffffff-0000-0000-0000-000000000007" Value="8" Type="float"/>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="SummonBehavior" Guid="9a3e7372-82c5-45dd-a867-61ef5dea2738" InheritanceParent="8ff32cf0-32b0-4517-a9b7-16cceba7276a" />
+            <MemberComponentTemplate Name="Creature" Guid="ffffffff-0000-0000-0000-000000000009">
+              <Parameter Name="Description" Guid="ffffffff-0000-0000-0000-000000000010" Value="鸡是一种家禽，嘴短，翅膀短，不善于飞行，受到攻击会立刻逃跑。是前期很好的食物来源。" Type="string"/>
+              <Parameter Name="Category" Guid="ffffffff-0000-0000-0000-000000000011" Value="LandOther" Type="Game.CreatureCategory"/>
+              <Parameter Name="KillVerbs" Guid="ffffffff-0000-0000-0000-000000000012" Value="kicked" Type="string"/>
+              <Parameter Name="DisplayName" Guid="ffffffff-0000-0000-0000-000000000013" Value="鸡" Type="string"/>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="HerdBehavior" Guid="ffffffff-0000-0000-0000-000000000014" InheritanceParent="dfe7218e-ce14-4bde-8dac-f919c38e9efe">
+              <Parameter Name="HerdName" Guid="ffffffff-0000-0000-0000-000000000015" Value="Ostrich2" Type="string"/>
+              <Parameter Name="HerdingRange" Guid="ffffffff-0000-0000-0000-000000000016" Value="20" Type="float"/>
+              <Parameter Name="AutoNearbyCreaturesHelp" Guid="ffffffff-0000-0000-0000-000000000017" Value="True" Type="bool"/>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="FeedBehavior" Guid="ffffffff-0000-0000-0000-000000000018" InheritanceParent="3d5c9b46-1592-45de-ae90-9d050021a5ad"/>
+            <MemberComponentTemplate Name="Loot" Guid="a000a000-0000-0000-0000-000000000074">
+              <ParameterSet Name="LootOnFire" Guid="a000a000-0000-0000-0000-000000000075">
+                <Parameter Name="1" Guid="a000a000-0000-0000-0000-000000000076" Value="CookedBirdBlock;1;1" Type="string" />
+              </ParameterSet>
+              <ParameterSet Name="Loot" Guid="a000a000-0000-0000-0000-000000000077">
+                <Parameter Name="1" Guid="a000a000-598d-45a5-90e1-557a734f8f65" Value="RawBirdBlock;1;2" Type="string" />
+                <Parameter Name="2" Guid="a000a000-39c9-470e-b8fb-750e460caa26" Value="FeatherBlock;2;4" Type="string" />
+              </ParameterSet>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="Miner" Guid="ffffffff-0000-0000-0000-000000000024" InheritanceParent="8acca888-ba39-464f-bcf5-6ae15e448c62">
+              <Parameter Name="AttackPower" Guid="ffffffff-0000-0000-0000-000000000025" Value="1" Type="float"/>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="Locomotion" Guid="ffffffff-0000-0000-0000-000000000026">
+              <Parameter Name="TurnSpeed" Guid="ffffffff-0000-0000-0000-000000000027" Value="6" Type="float"/>
+              <Parameter Name="WalkSpeed" Guid="ffffffff-0000-0000-0000-000000000028" Value="3.25" Type="float"/>
+              <Parameter Name="FlySpeed" Guid="ffffffff-0000-0000-0000-000000000029" Value="0" Type="float"/>
+              <Parameter Name="LadderSpeed" Guid="ffffffff-0000-0000-0000-000000000030" Value="0" Type="float"/>
+            </MemberComponentTemplate>
+           <MemberComponentTemplate Name="FlightlessBirdModel" Guid="a000a000-064b-4b57-9eaa-79f728861c01">
+              <Parameter Name="WalkAnimationSpeed" Guid="a000a000-0ff8-4990-90f2-c187fa70eae1" Value="0.6" Type="float" />
+              <Parameter Name="WalkLegsAngle" Guid="a000a000-e894-482a-93ab-6fc3f2287ec4" Value="0.42" Type="float" />
+              <Parameter Name="TextureOverride" Guid="a000a000-bc0c-4a19-a4d4-8f537a4dca8e" Value="Textures/Creatures/Ostrich2" Type="string" />
+              <Parameter Name="WalkBobHeight" Guid="a000a000-339b-4a52-873b-cfa4386b8e47" Value="0.1" Type="float" />
+              <Parameter Name="ModelName" Guid="a000a000-746f-43b7-a91f-d1ad971408b4" Value="Models/Ostrich2" Type="string" />
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="CreatureSounds" Guid="ffffffff-0000-0000-0000-000000000041">
+              <Parameter Name="AttackSound" Guid="ffffffff-0000-0000-0000-000000000042" Value="Audio/Creatures/Raven" Type="string"/>
+              <Parameter Name="IdleSound" Guid="ffffffff-0000-0000-0000-000000000043" Value="Audio/Creatures/Raven" Type="string"/>
+              <Parameter Name="PainSound" Guid="ffffffff-0000-0000-0000-000000000044" Value="Audio/Creatures/Raven" Type="string"/>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="Body" Guid="ffffffff-0000-0000-0000-000000000045">
+              <Parameter Name="BoxSize" Guid="a000a000-0000-0000-0000-000000000068" Value="0.8,0.8,0.8" Type="Vector3" />
+              <Parameter Name="Mass" Guid="a000a000-0000-0000-0000-000000000070" Value="35" Type="float" />
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="EatPickableBehavior" Guid="ffffffff-0000-0000-0000-000000000048">
+              <ParameterSet Name="FoodFactors" Guid="ffffffff-0000-0000-0000-000000000049">
+                <Parameter Name="Fruit" Guid="ffffffff-0000-0000-0000-000000000050" Value="1" Type="float"/>
+                <Parameter Name="Bread" Guid="ffffffff-0000-0000-0000-000000000051" Value="1" Type="float"/>
+              </ParameterSet>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="LayEggBehavior" Guid="50f5b857-e6d3-42cd-bee7-9a60371e3ae4"/>
+            <MemberComponentTemplate Name="WalkAroundBehavior" Guid="ffffffff-0000-0000-0000-000000000052" InheritanceParent="aebb86ce-4ee6-4ca0-850d-cd60051e1d71"/>
+            <ParameterSet Name="CreatureEggData" Guid="ffffffff-0000-0000-0000-000000000053">
+              <Parameter Name="NutritionalValue" Guid="a000a000-1297-419e-9ea5-8664182e896c" Value="0.2" Type="float" />
+              <Parameter Name="Color" Guid="ffffffff-0000-0000-0000-000000000054" Value="200,190,170" Type="Color"/>
+              <Parameter Name="TextureSlot" Guid="ffffffff-0000-0000-0000-000000000055" Value="147" Type="int"/>
+              <Parameter Name="DisplayName" Guid="ffffffff-0000-0000-0000-000000000056" Value="鸡蛋" Type="string"/>
+              <Parameter Name="EggTypeIndex" Guid="ffffffff-0000-0000-0000-000000000057" Value="50" Type="int"/>
+            </ParameterSet>
+          </EntityTemplate>
+
+          <EntityTemplate Name="鸡_Saddled" Guid="abb86c83-ec28-420f-aa95-98c83951e3b4" InheritanceParent="ffffffff-0000-0000-0000-000000000000">
+            <MemberComponentTemplate Name="FlightlessBirdModel" Guid="67e00f4b-7740-48fa-acaa-23ceff9f9c8d">
+              <Parameter Name="TextureOverride" Guid="a111a000-bc0c-4a19-a4d4-8f537a4dca8e" Value="Textures/Creatures/Ostrich2_Saddled" Type="string" />
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="SummonBehavior" Guid="993ad613-7212-4288-a62b-9c4a271008de">
+              <Parameter Name="IsEnabled" Guid="91a738e3-3450-4b3a-a268-adccef1b6966" Value="True" Type="bool" />
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="Loot" Guid="eb8ae41d-908c-4057-80b1-a0d1e993f094">
+              <ParameterSet Name="Loot" Guid="1afb5e07-25dd-4c30-9078-52fa9b8949c8">
+                <Parameter Name="1" Guid="a111a000-598d-45a5-90e1-557a734f8f65" Value="RawBirdBlock;2;2" Type="string" />
+                <Parameter Name="2" Guid="a111a000-39c9-470e-b8fb-750e460caa26" Value="FeatherBlock;4;4" Type="string" />
+              </ParameterSet>
+            </MemberComponentTemplate>
+            <MemberComponentTemplate Name="LayEggBehavior" Guid="50f5b867-e6d3-42cd-bee7-9a60371e3ae4"/>
+            <ParameterSet Name="CreatureEggData" Guid="850767b1-3d64-4e47-ad00-c1bdd63f324c">
+              <Parameter Name="NutritionalValue" Guid="a000a000-1297-419e-9ea5-8664182e887c" Value="0.3" Type="float" />
+              <Parameter Name="Color" Guid="ffffffff-0000-0000-0000-000000000058" Value="200,190,0" Type="Color"/>
+              <Parameter Name="TextureSlot" Guid="ffffffff-0000-0000-0000-000000000059" Value="147" Type="int"/>
+              <Parameter Name="DisplayName" Guid="ffffffff-0000-0000-0000-000000000060" Value="金蛋" Type="string"/>
+              <Parameter Name="EggTypeIndex" Guid="b857246d-c7aa-43a1-9079-e403d7185999" Value="51" Type="int" />
+            </ParameterSet>
+          </EntityTemplate>
+        </Folder>
+</NewDatabase>

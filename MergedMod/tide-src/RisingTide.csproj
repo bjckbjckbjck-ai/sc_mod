@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>FunSurvivalTide</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Survivalcraft"><HintPath>..\..\Survivalcraft.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Engine"><HintPath>..\..\Engine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="EntitySystem"><HintPath>..\..\EntitySystem.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

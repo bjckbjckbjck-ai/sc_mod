@@ -1,0 +1,19 @@
+# Build intermediates
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Local game/runtime data — never commit these
+Worlds/
+Settings.xml
+UserId.dat
+OnlineAccessToken*
+ModLogs.txt
+*.log
+
+# Game assemblies are supplied by the user's Survivalcraft installation
+/Survivalcraft.dll
+/Engine.dll
+/EntitySystem.dll
+

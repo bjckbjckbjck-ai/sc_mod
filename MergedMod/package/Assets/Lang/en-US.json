@@ -1,0 +1,14 @@
+{
+  "Blocks": {
+    "FridgeBlock:0": { "DisplayName": "Fridge", "Description": "Uses snowballs to freeze food; frozen food can be thawed in a furnace.", "CRDescription:0": "Make a fridge" },
+    "FrozenBirdBlock:0": { "DisplayName": "Frozen Bird", "Description": "Frozen bird meat with a longer shelf life.", "CRDescription:0": "Freeze bird meat" },
+    "FrozenMeatBlock:0": { "DisplayName": "Frozen Meat", "Description": "Frozen meat with a longer shelf life.", "CRDescription:0": "Freeze meat" },
+    "FrozenFishBlock:0": { "DisplayName": "Frozen Fish", "Description": "Frozen fish with a longer shelf life.", "CRDescription:0": "Freeze fish" },
+    "CookedBirdBlock:0": { "DisplayName": "Cooked Bird", "CRDescription:1": "Thaw food" },
+    "CookedMeatBlock:0": { "DisplayName": "Cooked Meat", "CRDescription:1": "Thaw food" },
+    "CookedFishBlock:0": { "DisplayName": "Cooked Fish", "CRDescription:1": "Thaw food" },
+    "FrozenPumpkinBlock:0": { "DisplayName": "Frozen Pumpkin", "Description": "A frozen pumpkin with a longer shelf life.", "CRDescription:0": "Freeze pumpkin" },
+    "PumpkinBlock:0": { "DisplayName": "Pumpkin", "CRDescription:0": "Thaw pumpkin" }
+  },
+  "ContentWidgets": { "FridgeWidget": { "1": "Ingredient", "2": "Snow", "3": "...", "4": "Fridge", "5": "Inventory" } }
+}

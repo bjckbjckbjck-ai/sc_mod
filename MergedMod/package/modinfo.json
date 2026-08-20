@@ -1,0 +1,10 @@
+{
+  "Name": "bjck×oldman有趣生存·涨水危机",
+  "Version": "2.00",
+  "ApiVersion": "1.4",
+  "Description": "合并轻松配方、实用设施、黄金鸡、铁轨矿车与每日涨水危机；玩家死亡后的下一天改为退水一格。",
+  "ScVersion": "2.4",
+  "Author": "bjck & oldman",
+  "PackageName": "bjck.oldman.funsurvival.risingtide",
+  "Dependencies": []
+}

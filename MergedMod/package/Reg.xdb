@@ -1,0 +1,16 @@
+<NewDatabase>
+  <ProjectTemplate Name="Project" Guid="85023bf8-1c90-4dd1-9442-e6c13691d078">
+    <MemberSubsystemTemplate Name="RisingTide" Guid="9f2034e2-78b2-49ea-a7bb-9d5538087e61" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+      <Parameter Name="Class" Guid="5592af7d-4a8d-40ae-99f6-c37f6bd79a34" Value="Game.SubsystemRisingTide" Type="string" />
+    </MemberSubsystemTemplate>
+    <MemberSubsystemTemplate Name="MinecartBlockBehavior" Guid="61a03d8d-cf65-4cd8-96ba-26f1e528b47d" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+      <Parameter Name="Class" Guid="af5d6053-5730-4abe-94fe-e94630593d74" Value="Game.SubsystemMinecartBlockBehavior" Type="string" />
+    </MemberSubsystemTemplate>
+    <MemberSubsystemTemplate Name="WatertightDoorBlockBehavior" Guid="74a60de2-5324-45b0-88c7-df2ffd019f15" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+      <Parameter Name="Class" Guid="26994d15-d5af-48da-a21d-3174bc8c80db" Value="Game.SubsystemWatertightDoorBlockBehavior" Type="string" />
+    </MemberSubsystemTemplate>
+    <MemberSubsystemTemplate Name="WatertightTrapdoorBlockBehavior" Guid="0ec19668-c056-4ae1-9a59-24cab236836e" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+      <Parameter Name="Class" Guid="6db126c8-a986-4d6d-bbbf-8f7a683c6a91" Value="Game.SubsystemWatertightTrapdoorBlockBehavior" Type="string" />
+    </MemberSubsystemTemplate>
+  </ProjectTemplate>
+</NewDatabase>

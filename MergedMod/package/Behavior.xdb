@@ -1,0 +1,49 @@
+<Behavior>
+    <Folder Name="Gameplay" Guid="d3d4b692-acc9-4128-9b99-a5acf1de1fbb">
+      <ComponentTemplate Name="TameBySaddleBehavior" Description="使生物驯服的行为" Guid="99cb9da1-b959-4cbf-bfff-ea28fa8c37c8" InheritanceParent="6cc7245f-56f2-4a77-a3db-5f628b6369b3">
+        <Parameter Name="Class" Guid="77226651-9103-457c-9727-ed71b742b6c4" Value="Game.ComponentTameBySaddleBehavior" Type="string" />
+      </ComponentTemplate>
+    </Folder>
+
+
+
+		<Folder Name="Abstract" Guid="c6ba6a30-5042-4d3d-9bea-199cd4acc3fa">
+			<ProjectTemplate Name="Project" Guid="85023bf8-1c90-4dd1-9442-e6c13691d078">
+    		<MemberSubsystemTemplate Name="SafeBlockBehavior" Guid="ffffffff-9668-0990-0660-000066000088" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+					<ParameterSet Name="Datas" Guid="ab992d01-ac8c-4943-841d-558726122409" />
+					<Parameter Name="Class" Guid="ffffffff-9968-0990-0000-006609900011" Value="Game.SubsystemSafeBlockBehavior" Type="string"/>
+				</MemberSubsystemTemplate>
+
+        <MemberSubsystemTemplate Name="PlantChestBlockBehavior" Guid="ffffffff-9668-0990-0660-000066000089" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+          <ParameterSet Name="Datas" Guid="ab992d01-ac8c-4943-841d-558726122410" />
+          <Parameter Name="Class" Guid="ffffffff-9968-0990-0000-006609900012" Value="Game.SubsystemPlantChestBlockBehavior" Type="string"/>
+        </MemberSubsystemTemplate>
+
+      </ProjectTemplate>
+    </Folder>
+
+
+
+    <Folder Name="Entities" Guid="5fcdf35f-7001-442c-883e-e0502b15d291">
+    	<EntityTemplate Name="Safe" Guid="ffffffff-8998-0000-0000-000088066060">
+				<MemberComponentTemplate Name="BlockEntity" Guid="f66fffff-8888-6600-0000-000008800061" InheritanceParent="09a85cba-d94e-41b8-9497-f20ed942c17e"/>
+				<MemberComponentTemplate Name="Safe" Guid="fffff99f-8888-5500-0000-000000660062" InheritanceParent="81a44c6a-c30a-4f53-8d64-0c30aabab8f9">
+					<Parameter Name="SlotsCount" Guid="ffff99ff-8888-0000-0990-000009900063" Value="16" Type="int"/>
+					<Parameter Name="Class" Guid="ffffffff-8888-0000-8669-000000000664" Value="Game.ComponentXChest" Type="string"/>
+				</MemberComponentTemplate>
+			</EntityTemplate>
+
+      <EntityTemplate Name="PlantChest" Guid="ffffffff-8998-0000-0000-000088066061">
+        <MemberComponentTemplate Name="BlockEntity" Guid="f66fffff-8888-6600-0000-000008800062" InheritanceParent="09a85cba-d94e-41b8-9497-f20ed942c17e"/>
+        <MemberComponentTemplate Name="PlantChest" Guid="fffff99f-8888-5500-0000-000000660063" InheritanceParent="81a44c6a-c30a-4f53-8d64-0c30aabab8f9">
+          <Parameter Name="SlotsCount" Guid="ffff99ff-8888-0000-0990-000009900064" Value="16" Type="int"/>
+          <Parameter Name="Class" Guid="ffffffff-8888-0000-8669-000000000665" Value="Game.ComponentPlantChest" Type="string"/>
+        </MemberComponentTemplate>
+      </EntityTemplate>
+
+
+    </Folder>
+
+    <Parameter Name="Class" Guid="1c95cd40-26be-44cf-938a-157b318ff086" new-Value="Game.NewSubsystemPlantBlockBehavior" Type="string" />
+    <Parameter Name="Class" Guid="96e79f99-a082-4190-9ab6-835dc49ebbdd" new-Value="Game.NewSubsystemExplosions" Type="string" />
+</Behavior>

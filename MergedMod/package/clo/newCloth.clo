@@ -1,0 +1,3 @@
+<Clothes>
+    <ClothingData Index="22" DisplayName="足力健" Slot="Feet" ArmorProtection="1.0" Sturdiness="200" Insulation="2.0" MovementSpeedFactor="1.2" SteedMovementSpeedFactor="1" DensityModifier="0.2" IsOuter="True" CanBeDyed="False" Layer="1" PlayerLevelRequired="1" TextureName="Textures/Clothing/OldmanBoots" ImpactSoundsFolder="Audio/Impacts/Metal" Description="老汉牌足力健,助你安全落地" />
+</Clothes>

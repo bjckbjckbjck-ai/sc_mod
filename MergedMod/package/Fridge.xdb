@@ -1,0 +1,20 @@
+<冰箱>
+         <ProjectTemplate Name="Project" Guid="85023bf8-1c90-4dd1-9442-e6c13691d078">
+             <MemberSubsystemTemplate Name="FridgeBlockBehavior" Guid="ddddf-2021-bcfe-ccdd-abedbadf0020" InheritanceParent="fefb9590-4972-4893-b02a-76063611b745">
+                <Parameter Name="Class" Guid="dd0fe5824ddf-2021-bcfe-ccdd-abedbadf0021" Value="Game.SubsystemFridgeBlockBehavior" Type="string" />
+            </MemberSubsystemTemplate>                                   
+         </ProjectTemplate>
+
+   <Folder Name="Entities" Guid="5fcdf35f-7001-442c-883e-e0502b15d291">
+      <EntityTemplate Name="Fridge" Guid="dc0feddd-2021-6666-ccdd-abedbadf0015">
+        <MemberComponentTemplate Name="BlockEntity" Guid="dc0feddd-2021-6666-ccdd-abedbadf0016" InheritanceParent="09a85cba-d94e-41b8-9497-f20ed942c17e" />
+        <MemberComponentTemplate Name="Fridge" Guid="dc0feddd-2021-6666-ccdd-abedbadf0017" InheritanceParent="81a44c6a-c30a-4f53-8d64-0c30aabab8f9">
+          <Parameter Name="SlotsCount" Guid="dc0feddd-2021-6666-ccdd-abedbadf0018" Value="4" Type="int" />
+          <Parameter Name="FireTimeRemaining" Description="Fire time remaining, in seconds" Guid="dc0feddd-2021-6666-ccdd-abedbadf0019" Value="0" Type="float" />
+          <Parameter Name="HeatLevel" Description="Current heat level in zelaCampfire" Guid="dc0feddf-2021-6666-ccdd-abedbadf0020" Value="0" Type="float" />
+          <Parameter Name="Class" Guid="dc0feddd-2021-6666-ccdd-abedbadf0021" Value="Game.ComponentFridge" Type="string" />
+        </MemberComponentTemplate>
+      </EntityTemplate>      
+ 	</Folder>
+	    
+</冰箱>              

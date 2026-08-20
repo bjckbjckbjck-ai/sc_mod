@@ -1,0 +1,14 @@
+{
+  "Blocks": {
+    "FridgeBlock:0": { "DisplayName": "冰箱", "Description": "使用雪球冷冻食物，冷冻食物可在炉中解冻。", "CRDescription:0": "制作冰箱" },
+    "FrozenBirdBlock:0": { "DisplayName": "冷冻鸟肉", "Description": "更容易保存的冷冻鸟肉。", "CRDescription:0": "冷冻鸟肉" },
+    "FrozenMeatBlock:0": { "DisplayName": "冷冻肉", "Description": "更容易保存的冷冻肉。", "CRDescription:0": "冷冻肉" },
+    "FrozenFishBlock:0": { "DisplayName": "冷冻鱼肉", "Description": "更容易保存的冷冻鱼肉。", "CRDescription:0": "冷冻鱼肉" },
+    "CookedBirdBlock:0": { "DisplayName": "烤鸟肉", "CRDescription:1": "解冻食物" },
+    "CookedMeatBlock:0": { "DisplayName": "烤肉", "CRDescription:1": "解冻食物" },
+    "CookedFishBlock:0": { "DisplayName": "烤鱼", "CRDescription:1": "解冻食物" },
+    "FrozenPumpkinBlock:0": { "DisplayName": "冷冻南瓜", "Description": "更容易保存的冷冻南瓜。", "CRDescription:0": "冷冻南瓜" },
+    "PumpkinBlock:0": { "DisplayName": "南瓜", "CRDescription:0": "解冻南瓜" }
+  },
+  "ContentWidgets": { "FridgeWidget": { "1": "原料", "2": "雪", "3": "...", "4": "冰箱", "5": "背包" } }
+}

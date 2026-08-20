@@ -1,0 +1,14 @@
+<!--鸟-->
+<oldmod>
+    <EntityTemplate Name="Bird" Guid="0cb14482-b936-410e-9317-66d385d7d2fd" InheritanceParent="3f077159-f492-419b-859a-bb051de6339f">
+        <MemberComponentTemplate Name="LayEggBehavior" Guid="def275ff-8687-4b51-bafa-ad4ca638002e" InheritanceParent="9c8f236d-7a27-4cf4-b223-47a87cad977d">
+            <Parameter Name="LayFrequency" Guid="5951f75e-f006-4b6b-8cc5-fec6036d3573" Value="0.005" Type="float" />
+        </MemberComponentTemplate>
+    </EntityTemplate>
+
+    <!--呆呆鸟行为，鸟类无法对噪音和生物进行危险判断-->
+    <Parameter Name="Class" Guid="133f654f-836f-4caa-9848-b46b53d50f01" new-Value="Game.NewComponentFlyAwayBehavior" Type="string" />
+    <Parameter Name="LayFrequency" Guid="e3bfdb13-73df-442d-a705-ee52985732ea" new-Value="0.004" Type="float" />
+
+    <Parameter Name="Class" Guid="d3764c71-e1e7-48b1-b12a-17428daad169" new-Value="Game.SubsystemCreatureSpawn" Type="string" />
+</oldmod>
